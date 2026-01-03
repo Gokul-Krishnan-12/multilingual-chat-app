@@ -72,7 +72,7 @@ export default function ChatWindow({
       setLoading(true);
       try {
         const res = await fetch(
-          `http://localhost:8000/api/message/${conversationId}`,
+          `${process.env.NEXT_PUBLIC_BACKEND_URL}/api/message/${conversationId}`,
           {
             credentials: "include",
           }
@@ -108,7 +108,7 @@ export default function ChatWindow({
 
     try {
       const res = await fetch(
-        "http://localhost:8000/api/message/send",
+        `${process.env.NEXT_PUBLIC_BACKEND_URL}/api/message/send`,
         {
           method: "POST",
           credentials: "include",

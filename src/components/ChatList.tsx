@@ -72,11 +72,11 @@ export default function ChatList({
       </div>
 
       <div className="flex flex-col flex-1 min-w-0">
-        <span className="font-semibold truncate text-sm">
-          {user.name} {isSelf && <span className="text-[10px] opacity-70 ml-1 font-normal">(You)</span>}
+        <span className="font-bold truncate text-sm text-white">
+          {user.name} {isSelf && <span className="text-[10px] ml-1 font-normal">(You)</span>}
         </span>
         {lastMessagePreview && (
-          <p className={`text-xs truncate ${active ? "text-indigo-100" : "text-gray-500"}`}>
+          <p className={`text-xs truncate ${active ? "text-indigo-100" : "text-gray-500"} ${unreadCount > 0 ? "text-white font-bold opacity-80" :""}`}>
             {lastMessagePreview}
           </p>
         )}

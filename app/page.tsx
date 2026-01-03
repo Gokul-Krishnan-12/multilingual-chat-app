@@ -14,7 +14,7 @@ export default async function Home() {
   const cookieStore = await cookies();
   const allCookies = cookieStore.toString();
 
-  const res = await fetch("http://localhost:8000/users", {
+  const res = await fetch(`${process.env.NEXT_PUBLIC_BACKEND_URL}/users`, {
     headers: {
       "Cookie": allCookies,
     },

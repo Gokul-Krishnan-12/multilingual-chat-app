@@ -45,7 +45,7 @@ const Sidebar = ({
 
     setLoadingId(user._id);
     try {
-      const res = await fetch("http://localhost:8000/api/conversation/fetch", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_BACKEND_URL}/api/conversation/fetch`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "include",
